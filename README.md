@@ -1,5 +1,3 @@
-# vsfc-learning-curve
-Learning curve for Vietnamese sentiment classification: TF-IDF+LR vs TextCNN vs PhoBERT on UIT-VSFC
 # Learning curve cho phân loại cảm xúc tiếng Việt
 
 **Trạng thái:** đang thực hiện (work in progress).
