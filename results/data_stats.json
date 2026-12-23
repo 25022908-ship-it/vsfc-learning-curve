@@ -1,0 +1,64 @@
+{
+  "train": {
+    "rows": 11426,
+    "label_counts": {
+      "negative": 5325,
+      "neutral": 458,
+      "positive": 5643
+    },
+    "label_percent": {
+      "negative": 46.6,
+      "neutral": 4.01,
+      "positive": 49.39
+    },
+    "words_mean": 14.31,
+    "words_p95": 33.0,
+    "empty_texts": 0,
+    "duplicate_percent_within": 0.01,
+    "texts_with_conflicting_labels": 1
+  },
+  "validation": {
+    "rows": 1583,
+    "label_counts": {
+      "negative": 705,
+      "neutral": 73,
+      "positive": 805
+    },
+    "label_percent": {
+      "negative": 44.54,
+      "neutral": 4.61,
+      "positive": 50.85
+    },
+    "words_mean": 13.67,
+    "words_p95": 31.0,
+    "empty_texts": 0,
+    "duplicate_percent_within": 0.0,
+    "percent_also_in_train": 0.0
+  },
+  "test": {
+    "rows": 3166,
+    "label_counts": {
+      "negative": 1409,
+      "neutral": 167,
+      "positive": 1590
+    },
+    "label_percent": {
+      "negative": 44.5,
+      "neutral": 5.27,
+      "positive": 50.22
+    },
+    "words_mean": 14.22,
+    "words_p95": 34.0,
+    "empty_texts": 0,
+    "duplicate_percent_within": 0.0,
+    "percent_also_in_train": 0.0
+  },
+  "sha256": {
+    "train_sentences.txt": "5481dc1fa51f2fe72f22afd89b8aeb7f8945a126af7e66ac622e2ab0291130cb",
+    "train_sentiments.txt": "480480c3b9a6bc8bdf53339c721e93f8cc30472ac8f0bd21d4440ce1171aefac",
+    "validation_sentences.txt": "fb7c3cc3173e1383edc03779883d91bb4d6110c8dd881612572a256878aa23b4",
+    "validation_sentiments.txt": "a9584a22c926a54c6042236380c9a65ab8c41467477f7a5d794fb2505c96a9c3",
+    "test_sentences.txt": "75100e0559ecc0d7052870e2e7991391bfa7442bbaee91a6e271157c6fea343b",
+    "test_sentiments.txt": "0f04ebe3ada9655aff0a4c6eec27e5e7b8f552e26d3a6f06a35831e07e102f18"
+  }
+}
