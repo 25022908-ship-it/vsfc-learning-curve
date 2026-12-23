@@ -15,6 +15,12 @@ TF-IDF + Logistic Regression và TextCNN tự huấn luyện trên UIT-VSFC?
 UIT-VSFC (Nguyen et al., 2018). Giấy phép không rõ nên repo không chứa dữ liệu,
 chạy `python src/data.py` để tải về.
 
+```bash
+pip install -r requirements.txt
+python src/data.py    # tải, kiểm tra, tạo splits/train_subsets.csv
+python -m pytest      # test bằng dữ liệu giả
+```
+
 ## Kết quả
 Sẽ cập nhật.
 
