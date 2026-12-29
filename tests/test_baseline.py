@@ -63,8 +63,8 @@ def test_default_run_never_reads_test(fake_env):
     assert "test" not in loaded
     assert not (results / "test_metrics.csv").exists()
     runs = pd.read_csv(results / "validation_metrics.csv")
-    # 6 dòng tuning + 12 dòng learning curve, trùng nhau đúng 1 dòng (100%, seed 42).
-    assert len(runs) == 17
+    # 8 dòng tuning + 12 dòng learning curve, trùng nhau đúng 1 dòng (100%, seed 42).
+    assert len(runs) == 19
     assert (runs["f1_macro"] == 1).all()  # dữ liệu giả tách được hoàn toàn
 
 
@@ -74,7 +74,7 @@ def test_best_params_have_highest_validation_f1(fake_env):
         baseline.run(params, 100, 42)
     path = results / "validation_metrics.csv"
     runs = pd.read_csv(path)
-    runs["f1_macro"] = [0.1, 0.2, 0.3, 0.9, 0.4, 0.5]
+    runs["f1_macro"] = [0.1, 0.2, 0.3, 0.9, 0.4, 0.5, 0.6, 0.7]
     runs.to_csv(path, index=False)
     assert baseline.select_best_params() == {"C": 1, "ngram_max": 2}
 

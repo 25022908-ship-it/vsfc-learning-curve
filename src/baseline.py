@@ -22,7 +22,8 @@ import evaluate
 import segment
 
 MODEL_NAME = "tfidf_lr"
-GRID = [{"C": c, "ngram_max": n} for c, n in product((0.1, 1, 10), (1, 2))]
+# Lưới ban đầu C = 0.1, 1, 10. C = 10 tốt nhất và nằm ở biên, nên mở rộng một nấc (28/12/2026).
+GRID = [{"C": c, "ngram_max": n} for c, n in product((0.1, 1, 10, 100), (1, 2))]
 TUNE_LEVEL, TUNE_SEED = 100, 42
 MAX_ITER = 2000
 
