@@ -2,4 +2,5 @@ numpy
 pandas
 scikit-learn
 py_vncorenlp==0.1.4
+torch
 pytest
